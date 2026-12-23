@@ -4,7 +4,7 @@ software engineer. i build products end to end.
 
 right now that's **[shotspa](https://shotspa.com/?ref=github)**, a mac app that makes every screenshot come out polished. before that, i built systems serving 15M students at convegenius.
 
-<a href="https://shotspa.com/?ref=github"><img src="https://shotspa.com/img/og.jpg" alt="shotspa: stop editing your screenshots" width="560"></a>
+<a href="https://shotspa.com/?ref=github"><img src="https://shotspa.com/img/og.jpg" alt="shotspa: stop editing your screenshots" width="420"></a>
 
 ### things i've built
 
